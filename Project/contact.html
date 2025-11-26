@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+<body>
+
+   <header>
+       <img src="img/LOGO-01 big.png" alt="Zahr Medical Logo" class="logo">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reservation.html">reservation</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="feedback.html">feedback</a></li>
+                <li><a href="Log in.html">Sign in</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+  <div class="container">
+    <div class="contact-info">
+      <h2><span class="underline">Get</span> in touch</h2>
+      <div class="info-item">
+        <div class="icon red-bg"><i class="fas fa-map-marker-alt"></i></div>
+        <p>123 street,government, country</p>
+      </div>
+      <div class="info-item">
+        <div class="icon red-bg"><i class="fas fa-paper-plane"></i></div>
+        <p>username@gmail.com</p>
+      </div>
+      <div class="info-item">
+        <div class="icon red-bg"><i class="fas fa-phone-alt"></i></div>
+        <p>+2011000000 </p>
+      </div>
+    </div>
+<div class="contact-form">
+      <h2>Contact me</h2>
+      <form id="contactForm" novalidate>
+        <div class="input-row">
+          <input type="text" id="firstName" name="firstName" placeholder="First Name" required />
+          <input type="text" id="lastName" name="lastName" placeholder="Last Name" required />
+        </div>
+        <div class="input-row">
+          <input type="tel" id="phone" name="phone" placeholder="Phone" required />
+          <input type="email" id="email" name="email" placeholder="Email" required />
+        </div>
+        <textarea id="message" name="message" placeholder="Under development" rows="6"></textarea>
+        <button type="submit">SEND</button>
+      </form>
+      <div id="formMessage"></div>
+    </div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+body {
+  background: #fff;
+  color: #000;
+  padding: 40px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color:white;
+    color: rgb(7, 7, 7);
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+    height: 90px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(9, 9, 9);
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #9B2F77;
+}
+.container {
+  display: flex;
+  max-width: 900px;
+  margin: 0 auto;
+  gap: 60px;
+  align-items: flex-start;
+}
+.contact-info {
+  flex: 1;
+}
+.contact-info h2 {
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+.underline {
+  border-bottom: 4px solid #f1312e;
+  padding-bottom: 5px;
+  cursor: default;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.icon {
+  color: white;
+  font-size: 18px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.red-bg {
+  background-color: #f1312e;
+}
+.info-item p {
+  font-size: 16px;
+}
+/* Contact Form */
+.contact-form {
+  flex: 1.2;
+}
+.contact-form h2 {
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.input-row {
+  display: flex;
+  gap: 20px;
+}
+nput[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+  flex: 1;
+  padding: 12px 18px;
+  font-size: 14px;
+  border-radius: 25px;
+  border: none;
+  background-color: #f2f2f2;
+  font-family: 'Arial', sans-serif;
+}
+textarea {
+  border-radius: 25px;
+  resize: none;
+}
+button {
+  width: 100px;
+  align-self: flex-start;
+  background-color: #f1312e;
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #d12426;
+}
+#formMessage {
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #f1312e; 
+}
+#formMessage.success {
+  color: green;
+}
